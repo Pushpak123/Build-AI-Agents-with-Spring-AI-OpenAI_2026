@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="mcpclient" />
+        <module name="mcpclient (5)" />
+        <module name="mcpclient (4)" />
+        <module name="mcpclient (3)" />
+        <module name="mcpclient (2)" />
+        <module name="mcpclient (1)" />
+      </profile>
+      <profile name="Annotation profile for mcpserverremote" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.46/lombok-1.18.46.jar" />
+        </processorPath>
+        <module name="mcpserverremote" />
+        <module name="mcpserverremote (5)" />
+        <module name="mcpserverremote (3)" />
+        <module name="mcpserverremote (4)" />
+        <module name="mcpserverremote (1)" />
+        <module name="mcpserverremote (2)" />
+      </profile>
+      <profile name="Annotation profile for mcpserverstdio" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.48/lombok-1.18.48.jar" />
+        </processorPath>
+        <module name="mcpserverstdio" />
+      </profile>
+    </annotationProcessing>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="mcpclient" options="-parameters" />
+      <module name="mcpclient (1)" options="-parameters" />
+      <module name="mcpclient (2)" options="-parameters" />
+      <module name="mcpclient (3)" options="-parameters" />
+      <module name="mcpclient (4)" options="-parameters" />
+      <module name="mcpclient (5)" options="-parameters" />
+      <module name="mcpserverremote" options="-parameters" />
+      <module name="mcpserverremote (1)" options="-parameters" />
+      <module name="mcpserverremote (2)" options="-parameters" />
+      <module name="mcpserverremote (3)" options="-parameters" />
+      <module name="mcpserverremote (4)" options="-parameters" />
+      <module name="mcpserverremote (5)" options="-parameters" />
+      <module name="mcpserverstdio" options="-parameters" />
+    </option>
+  </component>
+</project>

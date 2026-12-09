@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/mcp-elicitation/mcpclient/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mcp-elicitation/mcpserverremote/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mcp-logging/mcpclient/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mcp-logging/mcpserverremote/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mcp-progress/mcpclient/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mcp-progress/mcpserverremote/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mcp-sampling/mcpclient/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mcp-sampling/mcpserverremote/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mcp-tool-filter/mcpclient/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mcp-tool-filter/mcpserverremote/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mcpclient/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mcpserverremote/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mcpserverstdio/src/main/java" charset="UTF-8" />
+  </component>
+</project>

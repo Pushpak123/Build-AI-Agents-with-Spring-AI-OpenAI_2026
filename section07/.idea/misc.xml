@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="MavenProjectsManager">
+    <option name="originalFiles">
+      <list>
+        <option value="$PROJECT_DIR$/mcpclient/pom.xml" />
+        <option value="$PROJECT_DIR$/mcp-logging/mcpclient/pom.xml" />
+        <option value="$PROJECT_DIR$/mcp-logging/mcpserverremote/pom.xml" />
+        <option value="$PROJECT_DIR$/mcp-progress/mcpclient/pom.xml" />
+        <option value="$PROJECT_DIR$/mcp-progress/mcpserverremote/pom.xml" />
+        <option value="$PROJECT_DIR$/mcp-sampling/mcpclient/pom.xml" />
+        <option value="$PROJECT_DIR$/mcp-sampling/mcpserverremote/pom.xml" />
+        <option value="$PROJECT_DIR$/mcpserverstdio/pom.xml" />
+        <option value="$PROJECT_DIR$/mcp-elicitation/mcpclient/pom.xml" />
+        <option value="$PROJECT_DIR$/mcp-elicitation/mcpserverremote/pom.xml" />
+        <option value="$PROJECT_DIR$/mcp-tool-filter/mcpclient/pom.xml" />
+        <option value="$PROJECT_DIR$/mcp-tool-filter/mcpserverremote/pom.xml" />
+        <option value="$PROJECT_DIR$/mcpserverremote/pom.xml" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_25" default="true" project-jdk-name="25" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/out" />
+  </component>
+</project>

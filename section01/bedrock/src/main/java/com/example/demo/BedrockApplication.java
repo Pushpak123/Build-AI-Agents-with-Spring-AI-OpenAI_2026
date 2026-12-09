@@ -1,0 +1,14 @@
+package com.example.demo;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class BedrockApplication {
+
+	public static void main(String[] args) {
+        SpringApplication.run(BedrockApplication.class, args);
+        System.out.println("hello java world");
+	}
+
+}

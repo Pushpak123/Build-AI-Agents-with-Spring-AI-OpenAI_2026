@@ -1,0 +1,27 @@
+package com.example.demo.entity;
+
+import jakarta.persistence.*;
+import lombok.*;
+
+import java.time.LocalDateTime;
+
+@Getter
+@Setter
+@NoArgsConstructor
+@AllArgsConstructor
+@Builder
+@Entity
+@Table(name = "helpdesk_tickets")
+public class HelpDeskTicket {
+    @Id
+    @GeneratedValue(strategy = GenerationType.AUTO)
+    private Long id;
+    private String username;
+    private String issue;
+    private String status;
+    private LocalDateTime createdAt;
+    private LocalDateTime eta;
+
+
+
+}
